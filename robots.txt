@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /manager/
+Disallow: /Planner/
+Sitemap: https://heartandoaks.com/sitemap.xml
